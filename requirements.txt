@@ -1,0 +1,15 @@
+# Maze Solver Dependencies
+# ========================
+
+# Core dependencies
+numpy
+
+# Optional: For advanced visualization
+matplotlib
+
+# Optional: For testing
+pytest
+pytest-cov
+
+# Optional: For performance benchmarking
+memory-profiler
